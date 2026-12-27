@@ -48,6 +48,54 @@ const photos = [
     "title": "GDGoC Core Team Farewell",
     "caption": "Attending the GDGoC core team farewell.",
     "href": "index.html#head-ai-ml"
+  },
+  {
+    "project": "raisa",
+    "src": "raisa-whatsapp.png",
+    "alt": "RAISA prototype responding to roaming questions in WhatsApp",
+    "title": "RAISA",
+    "caption": "The RAISA prototype answers international roaming inquiries in WhatsApp.",
+    "href": "index.html#raisa"
+  },
+  {
+    "project": "roaming-dashboard",
+    "src": "roaming-inbound-overview.png",
+    "alt": "Power BI dashboard with inbound roaming charts across several countries",
+    "title": "International Roaming Dashboard",
+    "caption": "Power BI overview of inbound roaming traffic and subscribers across countries.",
+    "href": "index.html#roaming-dashboard"
+  },
+  {
+    "project": "roaming-dashboard",
+    "src": "roaming-inbound-country.png",
+    "alt": "Power BI dashboard showing inbound roaming charts filtered to one country",
+    "title": "International Roaming Dashboard",
+    "caption": "Country-filtered view of inbound roaming traffic, subscribers, and network performance.",
+    "href": "index.html#roaming-dashboard"
+  },
+  {
+    "project": "raisa",
+    "src": "raisa-architecture.jpeg",
+    "alt": "Diagram showing RAISA’s knowledge base, core system, and WhatsApp interface.",
+    "title": "RAISA architecture slide",
+    "caption": "Diagram showing RAISA’s knowledge base, core system, and WhatsApp interface.",
+    "href": "index.html#raisa"
+  },
+  {
+    "project": "roaming-dashboard",
+    "src": "roaming-outbound.jpeg",
+    "alt": "Power BI view of outbound roaming subscribers, traffic, and network performance.",
+    "title": "Outbound roaming dashboard",
+    "caption": "Power BI view of outbound roaming subscribers, traffic, and network performance.",
+    "href": "index.html#roaming-dashboard"
+  },
+  {
+    "project": "roaming-dashboard",
+    "src": "roaming-blocked-calls.jpeg",
+    "alt": "Related Indosat dashboard view showing blocked and rejected international calls by carrier.",
+    "title": "Blocked international call records",
+    "caption": "Related Indosat dashboard view showing blocked and rejected international calls by carrier.",
+    "href": "index.html#roaming-dashboard"
   }
 ];
 
