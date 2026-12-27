@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Software Projects — Rifan Nashir Haitamy Wijaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="masthead">
+  <div class="shell masthead-inner">
+    <a class="brand" href="index.html">Rifan Wijaya</a>
+    <nav aria-label="Main navigation"><a data-section-route href="aimlproject.html">AI/ML</a><span aria-current="page">Software</span><a data-section-route href="academicsandachievements.html">Academics</a><a data-section-route href="organizations.html">Organizations</a></nav>
+  </div>
+</div>
+<main id="content" class="shell detail">
+  <header class="detail-header">
+    <h1>Software Projects</h1>
+  </header>
+  <section id="software" aria-labelledby="software-title">
+      <h2 id="software-title" class="sr-only">Overview</h2>
+      <p class="section-intro">At Siemens Indonesia, I worked on tools for permits, expense approvals, and contractor assessments. The work ranged from defining what a system should do to automating steps that users had been handling manually.</p>
+      <div class="projects-grid">
+        <article class="project-card" id="work-permit">
+        <p class="project-tech">Software Developer Intern · In development</p>
+        <h3 class="project-name">Work Permit Management System</h3>
+        <p class="project-status">Internal Project</p>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>.NET</li><li>Angular</li><li>Microsoft SQL Server</li></ul></div>
+        <p class="project-desc">I am developing a work permit system with .NET, Angular, and Microsoft SQL Server. I wrote the business requirements document and prioritized core features based on the urgency of user requests.</p>
+        
+      </article><article class="project-card">
+        <p class="project-tech">Software Developer Intern · Workflow automation</p>
+        <h3 class="project-name">Marketing Expense App</h3>
+        <p class="project-status">Internal Project</p>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>Power Automate</li><li>Power Apps</li><li>SharePoint</li><li>OneDrive</li></ul></div>
+        <p class="project-desc">I managed a marketing expense app for 40 active users. Automated approvals, notifications, and centralized records reduced manual expense entry by 55%.</p>
+        
+      </article><article class="project-card">
+        <p class="project-tech">IT EHS Intern · Workflow automation</p>
+        <h3 class="project-name">Contractor Safety Questionnaire App</h3>
+        <p class="project-status">Internal Project</p>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>Power Automate</li><li>Power Apps</li><li>SharePoint</li><li>OneDrive</li><li>LLM</li><li>Robotic Process Automation</li></ul></div>
+        <p class="project-desc">I built an app that combined a large language model with robotic process automation for contractor assessments. It reduced manual assessment work by 50% for 18 users.</p>
+        
+      </article>
+      </div>
+    </section>
+</main>
+<footer class="shell site-footer">
+  <span>Rifan Nashir Haitamy Wijaya</span>
+  <a href="https://github.com/rifan-refun">GitHub ↗</a>
+</footer>
+  <script>
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      document.querySelectorAll('a[data-section-route]').forEach(link => {
+        link.setAttribute('href', link.getAttribute('href').replace(/index\.html$/, ''));
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organizations — Rifan Nashir Haitamy Wijaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="masthead">
+  <div class="shell masthead-inner">
+    <a class="brand" href="index.html">Rifan Wijaya</a>
+    <nav aria-label="Main navigation"><a data-section-route href="aimlproject.html">AI/ML</a><a data-section-route href="softwareproject.html">Software</a><a data-section-route href="academicsandachievements.html">Academics</a><span aria-current="page">Organizations</span></nav>
+  </div>
+</div>
+<main id="content" class="shell detail">
+  <header class="detail-header">
+    <h1>Organizations</h1>
+  </header>
+  <section id="organizations" aria-labelledby="organizations-title">
+      <h2 id="organizations-title" class="sr-only">Overview</h2>
+      <p class="section-intro">Alongside my studies, I have led machine learning education activities and coordinated partnerships for student programs.</p>
+      <div class="projects-grid">
+        <article class="project-card" id="head-ai-ml">
+        <p class="project-tech">GDGoC UIN Jakarta</p>
+        <h3 class="project-name">Head of AI/ML</h3>
+        <p class="project-desc">I led the design of 11 machine learning assignments with the GDGoC team for beginner and advanced classes. I organized weekly classes for more than 100 participants and mentored 10 students on their final projects.</p>
+        
+        <details class="photo-carousel project-photos" data-gallery data-project="head-ai-ml" data-prefix="./" hidden>
+          <summary>View Detail</summary>
+          <figure data-photo hidden>
+            <img alt="" loading="lazy" decoding="async">
+            <figcaption class="project-desc" data-caption></figcaption>
+          </figure>
+          <div class="photo-controls" data-controls hidden>
+            <button type="button" data-previous>← Previous</button>
+            <span aria-live="polite" data-position></span>
+            <button type="button" data-next>Next →</button>
+          </div>
+        </details>
+      </article><article class="project-card">
+        <p class="project-tech">HIMSI UIN Jakarta</p>
+        <h3 class="project-name">Head of External Relations</h3>
+        <p class="project-desc">I managed relationships with more than 30 external contacts and oversaw five student programs, coordinating with stakeholders inside and outside the organization.</p>
+        
+      </article>
+      </div>
+    </section>
+</main>
+<footer class="shell site-footer">
+  <span>Rifan Nashir Haitamy Wijaya</span>
+  <a href="https://github.com/rifan-refun">GitHub ↗</a>
+</footer>
+  <script>
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      document.querySelectorAll('a[data-section-route]').forEach(link => {
+        link.setAttribute('href', link.getAttribute('href').replace(/index\.html$/, ''));
+      });
+    }
+  </script>
+</body>
+</html>

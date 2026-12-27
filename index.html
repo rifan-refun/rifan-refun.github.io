@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rifan Nashir Haitamy Wijaya — Information Systems Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="masthead">
+  <div class="shell masthead-inner">
+    <a class="brand" href="#content">Rifan Wijaya</a>
+    <nav aria-label="Main navigation">
+      <a href="#ai-ml-projects">AI/ML Projects</a>
+      <a href="#software-projects">Software Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+<main id="content" class="shell">
+  <header class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Information Systems Student</p>
+      <h1>Rifan Nashir<br> Haitamy Wijaya</h1>
+      <div class="hero-aside">
+        <p>I build software for everyday workflows and explore how machine learning can make information easier to find and use.</p>
+        <div class="actions">
+          <a class="button" href="#ai-ml-projects">See projects ↓</a>
+        </div>
+      </div>
+    </div>
+    <img class="hero-portrait" src="hero-portrait.png" width="1106" height="1422" alt="Portrait of Rifan Nashir Haitamy Wijaya" fetchpriority="high">
+  </header>
+  <div id="work">
+    <section class="work-category" id="ai-ml-projects" aria-labelledby="ai-ml-projects-title">
+      <h2 id="ai-ml-projects-title">AI/ML Projects</h2>
+      <div class="work-list">
+        <article class="project-card work-card" id="raisa">
+        <div><p class="project-tech">Freelance prototype · Indosat Ooredoo Hutchison</p><h3 class="project-name">RAISA</h3>
+        <p class="project-status">Confidential Source Code</p>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>Python</li><li>LangChain</li><li>ChromaDB</li><li>RAG</li></ul></div></div>
+        <div><p class="project-desc">I developed a retrieval-augmented chatbot prototype for international roaming inquiries across more than 100 countries. I used Python, LangChain, and ChromaDB to retrieve information relevant to a question.</p>
+        <p class="project-confidentiality">I developed RAISA on a remote server accessed via SSH. Its source code and implementation documentation are kept private for confidentiality.</p></div>
+      
+      </article>
+        <article class="project-card work-card">
+        <div><p class="project-tech">Individual coursework · NLP</p><h3 class="project-name">Airline Review Sentiment Analysis</h3>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>Beautiful Soup</li><li>VADER</li><li>DistilBERT</li><li>PyTorch</li><li>Hugging Face Transformers</li></ul></div></div>
+        <div><p class="project-desc">I collected and cleaned British Airways reviews, then used VADER to label the data and fine-tuned DistilBERT with PyTorch and Hugging Face Transformers. I reviewed precision, recall, and F1 for each sentiment class. The model made no neutral predictions on the small neutral test subset.</p><p class="project-links"><a href="https://github.com/rifan-refun/sentiment-analysis-bert">View sentiment analysis on GitHub</a></p></div>
+      </article>
+        <article class="project-card work-card">
+        <div><p class="project-tech">Individual project · Job simulation</p><h3 class="project-name">Natural Gas Price Forecasting</h3>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>Python</li><li>pandas</li><li>NumPy</li><li>statsmodels</li><li>SARIMAX</li></ul></div></div>
+        <div><p class="project-desc">I explored seasonal patterns in natural gas prices and built a SARIMAX prototype. I evaluated the forecasts with five-fold time-series cross-validation using RMSE.</p><p class="project-links"><a href="https://github.com/rifan-refun/jpmorgan-price-modelling">View forecasting on GitHub</a></p></div>
+      </article>
+        <article id="mirrabase" class="project-card work-card">
+        <div><p class="project-tech">Team lead · GDG AI Builder Cup 2026</p><h3 class="project-name">Mirrabase</h3>
+        <div class="project-tags"><p class="project-tags-label">Proposed team stack</p><ul class="tech-tags" aria-label="Proposed team stack"><li>Google Gemini API</li><li>Firebase Genkit</li><li>Google Cloud Run</li><li>Hono</li><li>TypeScript</li><li>Next.js</li><li>Firebase Hosting</li><li>Cloud Firestore</li><li>Firebase Authentication</li><li>Cloudflare R2</li><li>Kasera</li><li>RajaOngkir</li><li>Resend</li></ul></div></div>
+        <div><p class="project-desc">Our team designed a Gemini prototype to assess whether custom manufacturing orders could be fulfilled and estimate costs and lead times. As team lead, I coordinated project execution, shaped the business concept, prepared the pitch deck, and defined the go-to-market strategy.</p><p class="project-links"><a href="https://github.com/mirrabase/OI-Manufacture">View team repository on GitHub</a> · <a href="https://drive.google.com/file/d/1HnN2gzLmlbNbFX42CZxOTnu3Wd4ysn0z/view?usp=sharing">Watch demo</a></p></div>
+      
+        <details class="photo-carousel project-photos" data-gallery data-project="mirrabase" data-prefix="./" hidden>
+          <summary>View Detail</summary>
+          <figure data-photo hidden>
+            <img alt="" loading="lazy" decoding="async">
+            <figcaption class="project-desc" data-caption></figcaption>
+          </figure>
+          <div class="photo-controls" data-controls hidden>
+            <button type="button" data-previous>← Previous</button>
+            <span aria-live="polite" data-position></span>
+            <button type="button" data-next>Next →</button>
+          </div>
+        </details>
+      </article>
+      <article class="project-card work-card" id="roaming-dashboard"><div><p class="project-tech">Freelance analytics · Indosat Ooredoo Hutchison</p><h3 class="project-name">International Roaming Dashboard</h3>
+        <p class="project-status">Internal Project</p>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>Power BI</li></ul></div></div><div><p class="project-desc">I processed more than 60 datasets containing inbound and outbound roaming traffic metrics and used them to build a Power BI dashboard. I designed separate views for each traffic direction to show how roaming volumes changed across Indosat’s international partner networks from week to week.</p>
+        <p class="project-desc">I added filters for operator, country, and date range, along with a ranking of countries by roaming traffic. These views made it possible to compare weekly trends and see which countries recorded the most traffic for the selected operator and period.</p></div>
+      </article>
+      </div>
+    </section>
+    <section class="work-category" id="software-projects" aria-labelledby="software-projects-title">
+      <h2 id="software-projects-title">Software Projects</h2>
+      <div class="work-list">
+        <article class="project-card work-card" id="work-permit">
+        <div><p class="project-tech">Software Developer Intern · In development</p><h3 class="project-name">Work Permit Management System</h3>
+        <p class="project-status">Internal Project</p>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>.NET</li><li>Angular</li><li>Microsoft SQL Server</li></ul></div></div>
+        <div><p class="project-desc">I am developing a work permit system with .NET, Angular, and Microsoft SQL Server. I wrote the business requirements document and prioritized core features based on the urgency of user requests.</p></div>
+      </article>
+        <article class="project-card work-card">
+        <div><p class="project-tech">Software Developer Intern · Workflow automation</p><h3 class="project-name">Marketing Expense App</h3>
+        <p class="project-status">Internal Project</p>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>Power Automate</li><li>Power Apps</li><li>SharePoint</li><li>OneDrive</li></ul></div></div>
+        <div><p class="project-desc">I managed a marketing expense app for 40 active users. Automated approvals, notifications, and centralized records reduced manual expense entry by 55%.</p></div>
+      </article>
+        <article class="project-card work-card">
+        <div><p class="project-tech">IT EHS Intern · Workflow automation</p><h3 class="project-name">Contractor Safety Questionnaire App</h3>
+        <p class="project-status">Internal Project</p>
+        <div class="project-tags"><p class="project-tags-label">Tech stack</p><ul class="tech-tags" aria-label="Tech stack"><li>Power Automate</li><li>Power Apps</li><li>SharePoint</li><li>OneDrive</li><li>LLM</li><li>Robotic Process Automation</li></ul></div></div>
+        <div><p class="project-desc">I built an app that combined a large language model with robotic process automation for contractor assessments. It reduced manual assessment work by 50% for 18 users.</p></div>
+      </article>
+      </div>
+    </section>
+  </div>
+
+  <section id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">Experience</h2>
+    <div class="work-list">
+      <article class="project-card work-card">
+        <div><p class="project-tech">PT Siemens Indonesia · Since Sep 2026</p><h3 class="project-name">Software Developer Intern</h3></div>
+        <p class="project-desc">I work on tools for work permits and expense approvals. For the work permit system, I documented user requirements and prioritized core features based on request urgency.</p>
+      </article>
+      <article class="project-card work-card">
+        <div><p class="project-tech">PT Siemens Indonesia · Dec 2025–Jul 2026</p><h3 class="project-name">IT EHS Intern</h3></div>
+        <p class="project-desc">I built a contractor safety questionnaire app and started a data cleanup campaign using storage reports from individual divisions.</p>
+      </article>
+      <article class="project-card work-card">
+        <div><p class="project-tech">Indosat Ooredoo Hutchison · Freelance · Aug 2025–Jan 2026</p><h3 class="project-name">AI/ML Developer and Data Analyst</h3></div>
+        <p class="project-desc">Alongside the RAISA chatbot prototype, I combined more than 60 international roaming datasets in Power BI to track traffic, revenue, and network performance.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="education" aria-labelledby="about-title">
+    <h2 id="about-title">About</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <p class="project-tech">UIN Syarif Hidayatullah Jakarta · Bachelor&#x27;s degree in progress</p>
+        <h3 class="project-name">Information Systems</h3>
+        <p class="project-desc">I began studying Information Systems in September 2023 and expect to graduate in September 2027.</p>
+        
+      </article>
+      <article class="project-card">
+        <p class="project-tech">Co-author · TEKNOSI, 2026</p>
+        <h3 class="project-name">Sharia-Compliant Securities Crowdfunding</h3>
+        <div class="project-tags"><p class="project-tags-label">Team methods &amp; tools</p><ul class="tech-tags" aria-label="Team methods &amp; tools"><li>RAD</li><li>PIECES</li><li>BPMN</li><li>UML</li><li>Figma</li></ul></div>
+        <p class="project-desc">I co-authored a paper on the design of a Sharia-compliant securities crowdfunding platform for small businesses in a digital banking ecosystem. The study translated regulatory and Sharia contract requirements into business rules and functional requirements.</p>
+        <p class="project-links"><a href="https://doi.org/10.25077/TEKNOSI.v12i2.2026.402-410">Read the published paper via DOI</a></p>
+      </article>
+      <article class="project-card">
+        <p class="project-tech">Semifinalist · JBCC 2026</p>
+        <h3 class="project-name">LinkAja Syariah CARE</h3>
+        <div class="project-tags"><p class="project-tags-label">Proposal focus</p><ul class="tech-tags" aria-label="Proposal focus"><li>Activity discovery</li><li>Reminders</li><li>Payment integration planning</li></ul></div>
+        <p class="project-desc">My team, The Mavericks, proposed a four-phase roadmap for a digital experience for Muslim communities. The early phases focused on helping people discover activities and receive reminders.</p>
+        
+      </article>
+      <article class="project-card">
+        <p class="project-tech">Data analytics, programming, and machine learning</p>
+        <h3 class="project-name">Certifications</h3>
+        <p class="project-desc">I completed Cisco Data Analytics Essentials and Python 1 &amp; 2, Oracle Database Design and SQL Programming, and Dicoding Machine Learning Fundamentals.</p>
+        
+      </article>
+      <article class="project-card" id="head-ai-ml">
+        <p class="project-tech">GDGoC UIN Jakarta</p>
+        <h3 class="project-name">Head of AI/ML</h3>
+        <p class="project-desc">I led the design of 11 machine learning assignments with the GDGoC team for beginner and advanced classes. I organized weekly classes for more than 100 participants and mentored 10 students on their final projects.</p>
+        
+        <details class="photo-carousel project-photos" data-gallery data-project="head-ai-ml" data-prefix="./" hidden>
+          <summary>View Detail</summary>
+          <figure data-photo hidden>
+            <img alt="" loading="lazy" decoding="async">
+            <figcaption class="project-desc" data-caption></figcaption>
+          </figure>
+          <div class="photo-controls" data-controls hidden>
+            <button type="button" data-previous>← Previous</button>
+            <span aria-live="polite" data-position></span>
+            <button type="button" data-next>Next →</button>
+          </div>
+        </details>
+      </article>
+      <article class="project-card">
+        <p class="project-tech">HIMSI UIN Jakarta</p>
+        <h3 class="project-name">Head of External Relations</h3>
+        <p class="project-desc">I managed relationships with more than 30 external contacts and oversaw five student programs, coordinating with stakeholders inside and outside the organization.</p>
+        
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact</h2>
+    <a class="button" href="https://github.com/rifan-refun">GitHub Profile ↗</a>
+  </section>
+</main>
+<footer class="shell site-footer">
+  <span>Rifan Nashir Haitamy Wijaya</span>
+  <a href="https://github.com/rifan-refun">GitHub ↗</a>
+</footer>
+  <script>
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      document.querySelectorAll('a[data-section-route]').forEach(link => {
+        link.setAttribute('href', link.getAttribute('href').replace(/index\.html$/, ''));
+      });
+    }
+  </script>
+</body>
+</html>
